@@ -1,0 +1,68 @@
+{
+  "name": "pi-vllm-agent",
+  "version": "1.0.0",
+  "description": "🚀 A powerful vLLM agent client. Connect to remote GPU servers and perform coding tasks with tool calling capabilities.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "pi-vllm-agent": "dist/index.js",
+    "pvllm": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "chat": "node dist/index.js chat",
+    "config": "node dist/index.js config",
+    "test": "node dist/index.js test",
+    "lint": "eslint src --ext .ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "vllm",
+    "agent",
+    "llm",
+    "ai",
+    "coding-assistant",
+    "cli",
+    "openai-compatible",
+    "4090",
+    "gpu",
+    "tool-calling"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/pi-vllm-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/pi-vllm-agent/issues"
+  },
+  "homepage": "https://github.com/yourusername/pi-vllm-agent#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "openai": "^4.28.0",
+    "zod": "^3.22.4",
+    "zod-to-json-schema": "^3.22.4",
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "glob": "^10.3.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.18.0",
+    "@typescript-eslint/parser": "^6.18.0"
+  }
+}
